@@ -17,7 +17,7 @@
 
 <p>
   <a href="#-project-roadmap"><img src="https://img.shields.io/badge/Projects-44-0ea5e9?style=for-the-badge&logo=target&logoColor=white" alt="44 Projects" /></a>
-  <img src="https://img.shields.io/badge/Progress-2%2F44%20%285%25%29-22c55e?style=for-the-badge" alt="Progress: 2 of 44" />
+  <img src="https://img.shields.io/badge/Progress-3%2F44%20%287%25%29-22c55e?style=for-the-badge" alt="Progress: 3 of 44" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
 </p>
@@ -186,7 +186,7 @@ Predict continuous values such as salary, price, quality, demand or revenue.
 |---:|---|---|---|:---:|:---:|
 | 01 | Simple Linear Regression | Salary prediction from experience | [Salary Dataset](https://www.kaggle.com/datasets/abhishek14398/salary-dataset-simple-linear-regression) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/01-simple-linear-regression/01_simple_linear_regression.ipynb) | ✅ |
 | 02 | Multiple Linear Regression | House-price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/02-multiple-linear-regression/02_multiple_linear_regression.ipynb) | ✅ |
-| 03 | Polynomial Regression | Nonlinear salary prediction | [Salary Prediction](https://www.kaggle.com/datasets/rkiattisak/salaly-prediction-for-beginer) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/03-polynomial-regression/03_polynomial_regression.ipynb) | ⬜ |
+| 03 | Polynomial Regression | Nonlinear salary prediction | [Salary Prediction](https://www.kaggle.com/datasets/rkiattisak/salaly-prediction-for-beginer) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/03-polynomial-regression/03_polynomial_regression.ipynb) | ✅ |
 | 04 | Ridge Regression | Regularized house-price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/04-ridge-regression/04_ridge_regression.ipynb) | ⬜ |
 | 05 | Lasso Regression | Price prediction with feature selection | [Housing Prices](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/05-lasso-regression/05_lasso_regression.ipynb) | ⬜ |
 | 06 | Elastic Net | Combined L1 and L2 regularization | [Housing Prices](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/06-elastic-net/06_elastic_net.ipynb) | ⬜ |
@@ -345,19 +345,19 @@ Every completed project must satisfy this checklist:
 
 <div align="center">
 
-### 2 of 44 Projects Completed
+### 3 of 44 Projects Completed
 
-<img src="https://img.shields.io/badge/Overall%20Progress-5%25-22c55e?style=for-the-badge" alt="Overall progress: 5 percent" />
+<img src="https://img.shields.io/badge/Overall%20Progress-7%25-22c55e?style=for-the-badge" alt="Overall progress: 7 percent" />
 
 | Category | Completed | Total |
 |---|---:|---:|
-| Regression | 2 | 13 |
+| Regression | 3 | 13 |
 | Classification | 0 | 15 |
 | Clustering and dimensionality reduction | 0 | 7 |
 | Anomaly detection | 0 | 3 |
 | Association rules | 0 | 2 |
 | Recommendation systems | 0 | 4 |
-| **Overall** | **2** | **44** |
+| **Overall** | **3** | **44** |
 
 </div>
 
