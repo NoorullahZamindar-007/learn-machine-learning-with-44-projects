@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/License-MIT-8b5cf6?style=flat-square" alt="MIT License" />
 </p>
 
-<a href="https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/01-simple-linear-regression/01_simple_linear_regression.ipynb">
+<a href="https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/01-simple-linear-regression/01_simple_linear_regression.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open Project 01 in Colab" />
 </a>
 
@@ -184,7 +184,7 @@ Predict continuous values such as salary, price, quality, demand or revenue.
 
 | # | Algorithm | Practical project | Dataset | Colab | Status |
 |---:|---|---|---|:---:|:---:|
-| 01 | Simple Linear Regression | Salary prediction from experience | [Salary Dataset](https://www.kaggle.com/datasets/abhishek14398/salary-dataset-simple-linear-regression) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/01-simple-linear-regression/01_simple_linear_regression.ipynb) | ✅ |
+| 01 | Simple Linear Regression | Salary prediction from experience | [Salary Dataset](https://www.kaggle.com/datasets/abhishek14398/salary-dataset-simple-linear-regression) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/01-simple-linear-regression/01_simple_linear_regression.ipynb) | ✅ |
 | 02 | Multiple Linear Regression | House-price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/02-multiple-linear-regression/02_multiple_linear_regression.ipynb) | ✅ |
 | 03 | Polynomial Regression | Nonlinear salary prediction | [Salary Prediction](https://www.kaggle.com/datasets/rkiattisak/salaly-prediction-for-beginer) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/03-polynomial-regression/03_polynomial_regression.ipynb) | ✅ |
 | 04 | Ridge Regression | Regularized house-price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/04-ridge-regression/04_ridge_regression.ipynb) | ✅ |
