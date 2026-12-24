@@ -32,7 +32,7 @@ census-derived data, loaded at runtime and never committed). 20,640 block groups
 
 ## Results (real run, seed 42, 80/20 split)
 Plainly stated: the tuned forest is **not** the best single model here — tuned
-HistGradientBoosting edges it in CV — and stacking the leaders wins overall.
+HistGradientBoosting edges it in CV — and stacking the leaders wins the local contest. On Kaggle/Colab, where LightGBM/XGBoost are installed, **LightGBM wins overall** (CV R² 0.8598, test R² **0.8643**, RMSE $42,173.66, MAE $26,871.30, MAPE 15.21%; verified 24 Dec 2026, Kaggle runtime 15m 7s, Colab Run-all clean).
 
 | Model | CV R² | Test R² | Test RMSE | Test MAE | MAPE |
 |---|---:|---:|---:|---:|---:|
