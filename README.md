@@ -17,7 +17,7 @@
 
 <p>
   <a href="#-project-roadmap"><img src="https://img.shields.io/badge/Projects-44-0ea5e9?style=for-the-badge&logo=target&logoColor=white" alt="44 Projects" /></a>
-  <img src="https://img.shields.io/badge/Progress-9%2F44%20%2820%25%29-22c55e?style=for-the-badge" alt="Progress: 9 of 44" />
+  <img src="https://img.shields.io/badge/Progress-10%2F44%20%2823%25%29-22c55e?style=for-the-badge" alt="Progress: 10 of 44" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
   <img src="https://img.shields.io/badge/Google-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
 </p>
@@ -193,7 +193,7 @@ Predict continuous values such as salary, price, quality, demand or revenue.
 | 07 | Support Vector Regression | Wine-quality prediction | [Wine Quality](https://www.kaggle.com/datasets/yasserh/wine-quality-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/07-support-vector-regression/07_support_vector_regression.ipynb) | ✅ |
 | 08 | Decision Tree Regressor | Rule-based house-price prediction | [House Values](https://www.kaggle.com/datasets/prokshitha/home-value-insights) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/08-decision-tree-regressor/08_decision_tree_regressor.ipynb) | ✅ |
 | 09 | Random Forest Regressor | Ensemble house-price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/09-random-forest-regressor/09_random_forest_regressor.ipynb) | ✅ |
-| 10 | Gradient Boosting Regressor | Advanced house-price prediction | [Housing Regression](https://www.kaggle.com/datasets/denkuznetz/housing-prices-regression) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/10-gradient-boosting-regressor/10_gradient_boosting_regressor.ipynb) | ⬜ |
+| 10 | Gradient Boosting Regressor | Advanced house-price prediction | [Housing Regression](https://www.kaggle.com/datasets/denkuznetz/housing-prices-regression) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NoorullahZamindar-007/learn-machine-learning-with-44-projects/blob/main/projects/10-gradient-boosting-regressor/10_gradient_boosting_regressor.ipynb) | ✅ |
 | 11 | XGBoost Regressor | Production-style price prediction | [Housing Prices](https://www.kaggle.com/datasets/yasserh/housing-prices-dataset) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/11-xgboost-regressor/11_xgboost_regressor.ipynb) | ⬜ |
 | 12 | LightGBM Regressor | Fast tabular price prediction | [California Housing](https://www.kaggle.com/datasets/camnugent/california-housing-prices) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/12-lightgbm-regressor/12_lightgbm_regressor.ipynb) | ⬜ |
 | 13 | CatBoost Regressor | Salary prediction with categories | [Salary Data](https://www.kaggle.com/datasets/mohithsairamreddy/salary-data) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/learn-machine-learning-with-44-projects/blob/main/projects/13-catboost-regressor/13_catboost_regressor.ipynb) | ⬜ |
@@ -345,19 +345,19 @@ Every completed project must satisfy this checklist:
 
 <div align="center">
 
-### 9 of 44 Projects Completed
+### 10 of 44 Projects Completed
 
-<img src="https://img.shields.io/badge/Overall%20Progress-20%25-22c55e?style=for-the-badge" alt="Overall progress: 20 percent" />
+<img src="https://img.shields.io/badge/Overall%20Progress-23%25-22c55e?style=for-the-badge" alt="Overall progress: 23 percent" />
 
 | Category | Completed | Total |
 |---|---:|---:|
-| Regression | 9 | 13 |
+| Regression | 10 | 13 |
 | Classification | 0 | 15 |
 | Clustering and dimensionality reduction | 0 | 7 |
 | Anomaly detection | 0 | 3 |
 | Association rules | 0 | 2 |
 | Recommendation systems | 0 | 4 |
-| **Overall** | **9** | **44** |
+| **Overall** | **10** | **44** |
 
 </div>
 
